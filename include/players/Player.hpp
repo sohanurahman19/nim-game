@@ -7,7 +7,7 @@ class NimBoard;
 
 class Player {
 private:
-     Move computeOptionalMove(const NimBoard &board) const;
+     Move computeOptimalMove(const NimBoard &board) const;
      float elapsed_ = 0.0f;
      std::optional<Move> pendingMove_;
 public:
