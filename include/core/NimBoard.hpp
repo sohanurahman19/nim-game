@@ -15,5 +15,5 @@ public:
      int nimSum() const;
      bool applyMove(const Move &move);
 private:
-     std::vector<int> piles;
+     std::vector<int> piles_;
 };
